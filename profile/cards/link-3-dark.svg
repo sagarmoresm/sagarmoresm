@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="86" viewBox="0 0 300 86">
-<title>Email (unconfigured)</title><metadata>Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) JetBrainsMono-Italic[wght].ttf: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+<title>Email</title><metadata>Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) JetBrainsMono-Italic[wght].ttf: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -107,4 +107,4 @@ g.flip{animation-name:flip}g.drop{animation-name:drop}g.draw{animation-name:draw
 }
 </style>
 <rect x="1" y="1" width="298" height="84" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<g class="flip" style="animation-delay:510ms"><path transform="translate(39 25) scale(1.5)" fill="none" stroke="#A98F8B" stroke-width="2" stroke-linecap="round" d="M2 4h20v16H2zM2 5l10 8 10-8"/><text x="101" y="52" font-size="25" fill="#A98F8B" text-anchor="start">Email</text></g></svg>
+<g class="flip" style="animation-delay:510ms"><path transform="translate(39 25) scale(1.5)" fill="none" stroke="#FF5A5E" stroke-width="2" stroke-linecap="round" d="M2 4h20v16H2zM2 5l10 8 10-8"/><text x="101" y="52" font-size="25" fill="#FBF3EC" text-anchor="start">Email</text></g></svg>

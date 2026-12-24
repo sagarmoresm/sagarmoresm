@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="86" viewBox="0 0 300 86">
-<title>LinkedIn (unconfigured)</title><metadata>Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) JetBrainsMono-Italic[wght].ttf: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+<title>LinkedIn</title><metadata>Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) JetBrainsMono-Italic[wght].ttf: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -107,4 +107,4 @@ g.flip{animation-name:flip}g.drop{animation-name:drop}g.draw{animation-name:draw
 }
 </style>
 <rect x="1" y="1" width="298" height="84" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
-<g class="flip" style="animation-delay:340ms"><path transform="translate(39 25) scale(1.5)" fill="none" stroke="#7A5E5A" stroke-width="2" stroke-linecap="round" d="M3 9v12M3 3v1M9 21V9m0 5q10-11 11 0v7"/><text x="101" y="52" font-size="25" fill="#7A5E5A" text-anchor="start">LinkedIn</text></g></svg>
+<g class="flip" style="animation-delay:340ms"><path transform="translate(39 25) scale(1.5)" fill="none" stroke="#9A0B10" stroke-width="2" stroke-linecap="round" d="M3 9v12M3 3v1M9 21V9m0 5q10-11 11 0v7"/><text x="101" y="52" font-size="25" fill="#1E0B0C" text-anchor="start">LinkedIn</text></g></svg>
