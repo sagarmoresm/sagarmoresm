@@ -155,13 +155,16 @@ for (const [theme, [bg, border, fg, muted, ...q]] of Object.entries(themes)) {
 @font-face{font-family:Jet;src:url(data:font/woff2;base64,${face.toString('base64')}) format('woff2')}
 text{font-family:Jet,monospace;font-variant-ligatures:none}
 @media (prefers-reduced-motion:no-preference){
-g[class]{transform-box:fill-box;transform-origin:center;animation:pop 12s both infinite}
-g.flip{animation-name:flip}g.drop{animation-name:drop}g.draw{animation-name:draw;transform-origin:top}g.glow{animation-name:glow}
-@keyframes pop{0%,96%,100%{opacity:0;transform:scale(.5)}3%,91%{opacity:1;transform:none}}
-@keyframes flip{0%,96%,100%{opacity:0;transform:scaleX(0)}5%,91%{opacity:1;transform:none}}
-@keyframes drop{0%,96%,100%{opacity:0;transform:translateY(-22px)}4%,91%{opacity:1;transform:none}}
-@keyframes draw{0%,96%,100%{transform:scaleY(0)}6%,91%{transform:none}}
-@keyframes glow{0%,96%,100%{opacity:0}3%,91%{opacity:1}10%{filter:brightness(1.8)}17%{filter:none}}
+g[class]{transform-box:fill-box;transform-origin:center;animation:pop 360ms ease 1 backwards}
+g.flip{animation-name:flip;animation-duration:600ms}
+g.drop{animation-name:drop;animation-duration:480ms}
+g.draw{animation-name:draw;animation-duration:720ms;transform-origin:top}
+g.glow{animation-name:glow;animation-duration:2s}
+@keyframes pop{from{opacity:0;transform:scale(.5)}}
+@keyframes flip{from{opacity:0;transform:scaleX(0)}}
+@keyframes drop{from{opacity:0;transform:translateY(-22px)}}
+@keyframes draw{from{transform:scaleY(0)}}
+@keyframes glow{from{opacity:0}18%{opacity:1}60%{filter:brightness(1.8)}}
 }
 </style>
 ${rect(1, 1, w - 2, h - 2, bg, 24, 'stroke="' + border + '" stroke-width="2"')}

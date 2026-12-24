@@ -20,6 +20,9 @@ for (const file of cards) {
     'prefers-reduced-motion',
   ])
     assert(xml.includes(marker))
+  const css = xml.match(/<style>([^]*?)<\/style>/)[1]
+  assert.doesNotMatch(css, /infinite|animation-iteration-count/, file)
+  assert.match(css, /animation:pop [^;{}]+ 1 backwards/, file)
   assert(!/NaN|undefined|Infinity/.test(xml), file)
   if (file.startsWith('languages'))
     assert.equal((xml.match(/width="25" height="25"/g) || []).length, 100)
