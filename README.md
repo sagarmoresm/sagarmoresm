@@ -8,7 +8,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt=" Commits 11 PRs 0 Issues 0 Stars 1 Repos 5"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt=" TypeScript 54%, JavaScript 15%, HTML 15%, Python 9%, CSS 7%, Other 0%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt=" Contributions 13 Last year, Current streak 1 Dec 24 – Dec 24, Longest streak 2 Oct 20 – Oct 21"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt=" Contributions 611 Last year, Current streak 8 Dec 17 – Dec 24, Longest streak 12 Sep 23 – Oct 4"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture></p>
 
