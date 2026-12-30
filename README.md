@@ -6,9 +6,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="TypeScript, JavaScript, React, Vite, Tailwind CSS, Node.js, Express, Drizzle, Python, FastAPI, HTML5, CSS, Docker, Git, GitHub, PostgreSQL"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt=" Commits 13 PRs 0 Issues 0 Stars 1 Repos 4"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt=" TypeScript 62%, CSS 19%, JavaScript 10%, HTML 6%, Python 3%, Other 0%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt=" Commits 40 PRs 0 Issues 0 Stars 2 Repos 5"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt=" TypeScript 71%, CSS 13%, JavaScript 11%, HTML 3%, Python 2%, Other 0%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt=" Contributions 634 Last year, Current streak 2 Dec 28 – Dec 29, Longest streak 12 Sep 23 – Oct 4"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt=" Contributions 636 Last year, Current streak 3 Dec 28 – Dec 30, Longest streak 12 Sep 23 – Oct 4"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture></p>
 
